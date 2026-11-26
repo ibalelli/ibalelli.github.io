@@ -22,6 +22,7 @@ Cours description
 * Individual work, in small groups (max. 3 students), using Python.
 * Objectives will be progressively set, every 2 sessions each group will have to provide the progress of their work (in the form of a notebook).
 
+<!---
 **Evaluation:**
 * *Continuous assessment (1/5):* Work progress - 1 notebook/project (Due on 05/03; 30/04; 05/05 respectively).
 * *Written report (2/5):* A written report (clean) in which all the results obtained are brought together, commented on and put into perspective. Due on 30/05.
@@ -31,6 +32,7 @@ Cours description
 
 1st project: binary classification
 ======
+-->
 
 <!---
 **Data (training and test sets)**
@@ -45,6 +47,7 @@ Cours description
 # [Data G6 (.zip)](http://ibalelli.github.io/files/course_material/mod_stat_BUT/Data_G6.zip) <br/>
 -->
 
+<!---
 * Download the breast cancer dataset using `load_breast_cancer` from `sklearn.datasets`.
 
 [Original paper](http://ibalelli.github.io/files/course_material/mod_stat_BUT/paper.pdf) <br/>
